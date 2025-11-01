@@ -1,0 +1,58 @@
+[
+  {
+    "id": "aqeedah_basics",
+    "title": "الأصول الثلاثة (مختارات) — The Three Fundamentals (Selections)",
+    "author": "محمد بن عبد الوهاب (رحمه الله)",
+    "language": "ar",
+    "tags": [
+      "aqeedah",
+      "salafi",
+      "beginner"
+    ],
+    "chapters": [
+      {
+        "title": "مقدمة — Introduction",
+        "paragraphs": [
+          {
+            "ar": "اعلم رحمك الله أنه يجب علينا تعلم أربع مسائل: العلم، والعمل به، والدعوة إليه، والصبر على الأذى فيه.",
+            "en": "Know—may Allah have mercy on you—that we must learn four matters: knowledge, acting upon it, calling to it, and being patient upon harm for its sake."
+          },
+          {
+            "ar": "العلم هو معرفة الله ومعرفة نبيّه ومعرفة دين الإسلام بالأدلة.",
+            "en": "Knowledge is to know Allah, His Prophet, and the religion of Islam with proofs."
+          }
+        ]
+      },
+      {
+        "title": "الأصل الأول — The First Principle",
+        "paragraphs": [
+          {
+            "ar": "أن الله خلقنا ورزقنا ولم يتركنا هملاً بل أرسل إلينا رسولاً فمن أطاعه دخل الجنة ومن عصاه دخل النار.",
+            "en": "That Allah created us and provided for us and did not leave us neglected. Rather, He sent a messenger to us: whoever obeys him enters Paradise and whoever disobeys him enters the Fire."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "adab_manners",
+    "title": "آداب طالب العلم — Etiquette of the Student of Knowledge",
+    "author": "منتخبات من كلام أهل العلم",
+    "language": "ar",
+    "tags": [
+      "adab",
+      "tarbiyah"
+    ],
+    "chapters": [
+      {
+        "title": "النّية — Intention",
+        "paragraphs": [
+          {
+            "ar": "الإخلاص أساس القبول، فمن أصلح سريرته أصلح الله علانيته.",
+            "en": "Sincerity is the foundation of acceptance; whoever rectifies his inner state, Allah rectifies his outward state."
+          }
+        ]
+      }
+    ]
+  }
+]
